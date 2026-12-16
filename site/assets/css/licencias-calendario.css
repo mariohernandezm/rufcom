@@ -1,0 +1,47 @@
+/* Calendar layout only; typography comes from the shared design system. */
+#calendario-examenes .exam-enrollment {
+  margin: var(--space-4) 0;
+  padding: var(--space-3) var(--space-4);
+  background: var(--color-primary);
+  border-left: 3px solid var(--color-action-border);
+  border-radius: var(--radius-control);
+}
+#calendario-examenes .exam-enrollment p { margin: 0; }
+#calendario-examenes .exam-calendar {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  overflow: hidden;
+}
+#calendario-examenes .exam-calendar-table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  margin: 0;
+}
+#calendario-examenes .exam-calendar-table :is(th, td) {
+  width: 50%;
+  text-align: left;
+  vertical-align: middle;
+  padding: var(--space-3) var(--space-4);
+  border: 0;
+}
+#calendario-examenes .exam-calendar-table thead {
+  background: var(--color-background);
+  color: var(--color-secondary);
+}
+#calendario-examenes .exam-calendar-table tbody tr {
+  border-top: 1px solid var(--color-border);
+}
+#calendario-examenes .exam-access { margin: var(--space-4) 0; }
+#calendario-examenes .exam-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3) var(--space-5);
+}
+@media (max-width: 600px) {
+  #calendario-examenes .exam-calendar-table :is(th, td) {
+    padding: var(--space-3);
+  }
+}
